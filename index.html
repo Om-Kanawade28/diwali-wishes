@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Diwali - Festival of Lights</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Background Elements -->
+        <div class="stars"></div>
+        
+        <!-- Main Content -->
+        <header class="header">
+            <div class="diya-animation">
+                <div class="diya">
+                    <div class="flame"></div>
+                </div>
+            </div>
+            <h1 class="main-title">
+                <span class="hindi-text">दीपावली की हार्दिक शुभकामनाएं</span>
+                <span class="english-text">Happy Diwali</span>
+            </h1>
+            <p class="subtitle">Festival of Lights & Joy</p>
+        </header>
+
+        <main class="main-content">
+            <div class="wishes-section">
+                <div class="wish-card">
+                    <div class="card-icon">🪔</div>
+                    <h3>May this Diwali</h3>
+                    <p>Bring endless joy, prosperity, and happiness to your life. May the divine light of Diwali illuminate your path and bless you with wisdom and strength.</p>
+                </div>
+                
+                <div class="wish-card">
+                    <div class="card-icon">✨</div>
+                    <h3>Light & Prosperity</h3>
+                    <p>May the festival of lights brighten your home and heart with happiness, and may this year bring you prosperity and success in all your endeavors.</p>
+                </div>
+                
+                <div class="wish-card">
+                    <div class="card-icon">🎆</div>
+                    <h3>Joy & Celebration</h3>
+                    <p>Wishing you and your family a very Happy Diwali! May this auspicious occasion fill your life with moments of joy, love, and beautiful memories.</p>
+                </div>
+            </div>
+
+            <div class="interactive-section">
+                <h2>Light a Virtual Diya</h2>
+                <p>Click on the diyas below to light them and make a wish!</p>
+                <div class="diyas-container">
+                    <div class="virtual-diya" onclick="lightDiya(this)">
+                        <div class="diya-base"></div>
+                        <div class="diya-flame hidden"></div>
+                    </div>
+                    <div class="virtual-diya" onclick="lightDiya(this)">
+                        <div class="diya-base"></div>
+                        <div class="diya-flame hidden"></div>
+                    </div>
+                    <div class="virtual-diya" onclick="lightDiya(this)">
+                        <div class="diya-base"></div>
+                        <div class="diya-flame hidden"></div>
+                    </div>
+                    <div class="virtual-diya" onclick="lightDiya(this)">
+                        <div class="diya-base"></div>
+                        <div class="diya-flame hidden"></div>
+                    </div>
+                    <div class="virtual-diya" onclick="lightDiya(this)">
+                        <div class="diya-base"></div>
+                        <div class="diya-flame hidden"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-section">
+                <blockquote>
+                    "Just as a single lamp can light up a dark room, may the light of Diwali illuminate your life with happiness, prosperity, and peace."
+                </blockquote>
+            </div>
+
+            <div class="celebration-buttons">
+                <button class="celebration-btn" onclick="shareWishes()">📱 Share Wishes</button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="mandala-pattern"></div>
+            <p>May the divine light guide you towards happiness and success</p>
+            <div class="creator-credit">
+                <p>Created with ❤️ by <strong>Om Kanawade</strong></p>
+                <p>Contact: <a href="tel:+91-YOUR-PHONE-NUMBER" class="phone-link">+91-8378818146</a></p>
+            </div>
+            <p class="year">Diwali 2025</p>
+        </footer>
+    </div>
+
+    <!-- Share Options Modal -->
+    <div id="shareModal" class="share-modal hidden">
+        <div class="share-content">
+            <h3>Share Diwali Wishes</h3>
+            <div class="share-options">
+                <button onclick="shareToWhatsApp()" class="share-btn whatsapp">
+                    📱 WhatsApp
+                </button>
+                <button onclick="shareToTelegram()" class="share-btn telegram">
+                    ✈️ Telegram
+                </button>
+                <button onclick="shareToFacebook()" class="share-btn facebook">
+                    📘 Facebook
+                </button>
+                <button onclick="shareToTwitter()" class="share-btn twitter">
+                    🐦 Twitter
+                </button>
+                <button onclick="copyToClipboard()" class="share-btn copy">
+                    📋 Copy Link
+                </button>
+            </div>
+            <button onclick="closeShareModal()" class="close-btn">✖️ Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
